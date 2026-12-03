@@ -1,0 +1,4 @@
+interface:
+  display_name: "数学建模论文工作台"
+  short_description: "赛题拆解、模型验证、论文结构与最终版式检查"
+  default_prompt: "使用 $math-modeling-paper 读取题面和附件，建立逐问交付表、选模依据与验证计划。"
